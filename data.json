@@ -83,6 +83,12 @@
    "name": "سوتارت SOUS TARTE",
    "price": 500,
    "unit": "piece"
+  },
+  {
+   "id": "mx80z6zf7t1h",
+   "name": "وردة حمراء",
+   "price": 200,
+   "unit": "g"
   }
  ],
  "projects": [
