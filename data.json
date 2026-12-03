@@ -101,6 +101,12 @@
    "name": "علبة LA TARTE",
    "price": 150,
    "unit": "piece"
+  },
+  {
+   "id": "mx8132ggndjt",
+   "name": "سمسم",
+   "price": 1500,
+   "unit": "kg"
   }
  ],
  "projects": [
