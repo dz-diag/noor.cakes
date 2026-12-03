@@ -59,6 +59,12 @@
    "name": "الجوز",
    "price": 1500,
    "unit": "kg"
+  },
+  {
+   "id": "mx80pdvur6fh",
+   "name": "الشكولاطة البيضاء",
+   "price": 700,
+   "unit": "kg"
   }
  ],
  "projects": [
