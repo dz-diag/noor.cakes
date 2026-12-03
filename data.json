@@ -71,6 +71,12 @@
    "name": "كريما سائلة",
    "price": 444.44,
    "unit": "L"
+  },
+  {
+   "id": "mx80tcepxy4i",
+   "name": "علبة أناناس",
+   "price": 400,
+   "unit": "piece"
   }
  ],
  "projects": [
