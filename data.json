@@ -65,6 +65,12 @@
    "name": "الشكولاطة البيضاء",
    "price": 700,
    "unit": "kg"
+  },
+  {
+   "id": "mx80rxjpd3ra",
+   "name": "كريما سائلة",
+   "price": 444.44,
+   "unit": "L"
   }
  ],
  "projects": [
