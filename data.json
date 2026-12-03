@@ -89,6 +89,12 @@
    "name": "وردة حمراء",
    "price": 200,
    "unit": "g"
+  },
+  {
+   "id": "mx810nnd0hqw",
+   "name": "شكل شوفة مباركة",
+   "price": 350,
+   "unit": "piece"
   }
  ],
  "projects": [
