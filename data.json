@@ -77,6 +77,12 @@
    "name": "علبة أناناس",
    "price": 400,
    "unit": "piece"
+  },
+  {
+   "id": "mx80xwzc7h2i",
+   "name": "سوتارت SOUS TARTE",
+   "price": 50,
+   "unit": "piece"
   }
  ],
  "projects": [
